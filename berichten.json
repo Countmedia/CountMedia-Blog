@@ -1,5 +1,77 @@
 [
   {
+    "slug": "ai-muziek-aanpassen",
+    "titel": "Eén instrument wijzigen, en de rest van het lied blijft staan",
+    "datum": "2026-12-17",
+    "status": "gepubliceerd",
+    "samenvatting": "Google bracht deze week Lyria 4 uit. Die AI maakt eerst een plan voor het lied, zodat u later één stukje kunt aanpassen.",
+    "inhoud": [
+      "Tot nu toe was AI-muziek vaak alles of niets. Klopte het refrein niet, dan moest het hele lied opnieuw. Met Lyria 4, dat Google op 15 december uitbracht, past u één deel of één instrument aan en blijft de rest zoals het was.",
+      "## Hoe werkt dat?",
+      "De AI schrijft eerst een tijdschema met coupletten, tempo, instrumenten en tekst. Pas daarna maakt hij het geluid, voor een nummer van 45 seconden tot vijf minuten. U kunt ook zelf iets aanleveren, zoals een drumritme, en daar muziek omheen laten maken. Elk nummer krijgt een onhoorbaar kenmerk, waaraan te zien is dat het met AI is gemaakt.",
+      "## Wat heeft u eraan?",
+      "Muziek onder een bedrijfsfilm kan zo beter meebewegen met het beeld. Houd wel rekening met beperkingen. Google zegt zelf dat heel kleine aanpassingen in een druk nummer nog lastig zijn, en niet elke functie is overal beschikbaar. Ook loopt er in Amerika een rechtszaak van muzikanten over het trainen van een eerdere versie. Lees daarom eerst de voorwaarden voordat u de muziek zakelijk gebruikt."
+    ],
+    "bronnen": [
+      {
+        "naam": "Music Business Worldwide: Lyria 4",
+        "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+      },
+      {
+        "naam": "SiliconANGLE: Lyria 4",
+        "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/"
+      }
+    ]
+  },
+  {
+    "slug": "foto-in-lagen",
+    "titel": "AI haalt een gewone foto uit elkaar in losse lagen",
+    "datum": "2026-12-17",
+    "status": "gepubliceerd",
+    "samenvatting": "Met Nano Banana 3 van Google past u één voorwerp in een foto aan, zonder dat de rest verandert.",
+    "inhoud": [
+      "Een gewone foto is één plat plaatje. Nano Banana 3, dat Google op 8 december uitbracht, haalt zo'n beeld uit elkaar in een achtergrond, voorwerpen en tekst. Wat achter een voorwerp verborgen zat, tekent de AI er zelf bij.",
+      "## Wat kunt u ermee?",
+      "U tikt een voorwerp aan en zegt wat er anders moet. De rest van de foto hoort dan gelijk te blijven. Ook kunt u een exacte huisstijlkleur opgeven, of de achtergrond doorzichtig maken. Google rolt het wereldwijd uit, onder meer in de Gemini-app voor gebruikers vanaf 18 jaar. De losse lagen zitten niet in elk programma. Daarvoor noemt Google vooral Flow, het programma voor makers.",
+      "## Wat heeft u eraan?",
+      "Een productfoto is zo sneller geschikt te maken voor een andere campagne of een ander seizoen. Bedenk wel dat de AI verzint wat hij niet kan zien. Controleer dus altijd of uw product nog klopt, zeker bij details, logo's en kleine tekst. En hoe beter de foto waarmee u begint, hoe minder de AI hoeft te raden."
+    ],
+    "bronnen": [
+      {
+        "naam": "Google: Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      },
+      {
+        "naam": "Android Authority: Nano Banana 3",
+        "url": "https://www.androidauthority.com/google-gemini-nano-banana-3-3743990/"
+      }
+    ]
+  },
+  {
+    "slug": "plaatje-wordt-tekening",
+    "titel": "Van plaatje naar een tekening die altijd scherp blijft",
+    "datum": "2026-12-17",
+    "status": "gepubliceerd",
+    "samenvatting": "Nieuwe AI van Baidu tekent een afbeelding na in losse vormen. Handig voor illustraties, maar gezichten gaan nog vaak mis.",
+    "inhoud": [
+      "Vergroot u een klein plaatje, dan wordt het wazig. Een vectortekening heeft dat probleem niet: die bestaat uit vormen en lijnen, en blijft scherp op een visitekaartje én op een vrachtwagen. Unlimited-SVG van het Chinese Baidu maakt zo'n tekening van een bestaand plaatje. Het kwam op 1 december uit en is gratis te downloaden.",
+      "## Hoe goed is het?",
+      "Een ontwerpbureau testte het met vijf afbeeldingen. Een eenvoudige, vlakke tekening kwam er het best uit. Bij drukkere beelden veranderden gezichten en kleuren, en één afbeelding mislukte helemaal. Een tekening duurde al snel enkele minuten op een zware computer. Ook Alibaba werkt aan zulke techniek: Qwen-SVG, aangekondigd op 10 december, moet zelfs beweging en geluid in één tekening zetten. Dat kunt u nog niet zelf gebruiken.",
+      "## Wat heeft u eraan?",
+      "Een oude illustratie kan zo een nieuw leven krijgen, bijvoorbeeld als begin van een animatie. Het blijft wel een nieuwe tekening, geen exacte kopie. Vergelijk logo's, letters en gezichten daarom altijd met het origineel, en gebruik alleen beeld waarvan u de rechten heeft."
+    ],
+    "bronnen": [
+      {
+        "naam": "Getillustrations: test van beide modellen",
+        "url": "https://getillustrations.com/blog/qwen-svg-vs-unlimited-svg/"
+      },
+      {
+        "naam": "Kombitz: nieuws over beeldmodellen",
+        "url": "https://www.kombitz.com/2026/12/05/ai-image-video-model-news-roundup-december-5-2026/"
+      }
+    ]
+  },
+  {
     "slug": "lange-ai-video",
     "titel": "AI maakt nu een minuut video in één keer",
     "datum": "2026-12-16",
