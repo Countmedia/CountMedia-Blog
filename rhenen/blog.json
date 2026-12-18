@@ -27,6 +27,12 @@
     "naam": "DagjeWeg: Kerstfeest op het Kasteel",
     "url": "https://www.dagjeweg.nl/activiteit/37968378/Kerstfeest-op-het-Kasteel"
    }
+  ],
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen",
+   "rustig"
   ]
  },
  {
@@ -53,6 +59,10 @@
     "naam": "Utrechts Landschap: wandelroute Blauwe Kamer (pdf)",
     "url": "https://www.utrechtslandschap.nl/content/uploads/2022/07/Rivieroeverreservaat-Blauwe-Kamer-2022.pdf"
    }
+  ],
+  "categorieen": [
+   "buiten",
+   "sportief"
   ]
  },
  {
@@ -81,6 +91,10 @@
     "naam": "Ouwehands Dierenpark",
     "url": "https://www.ouwehand.nl/"
    }
+  ],
+  "categorieen": [
+   "buiten",
+   "kinderen"
   ]
  }
 ]

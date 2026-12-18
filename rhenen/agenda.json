@@ -8,7 +8,11 @@
   "omschrijving": "Als de dieren gaan slapen, verandert de dierentuin in een wereld vol lichtfiguren. Alleen op bepaalde avonden; reserveer vooraf.",
   "url": "https://www.ouwehand.nl/",
   "status": "gepubliceerd",
-  "bron": "https://www.anwb.nl/eropuit/uitjes-en-tickets/dierentuinen/ouwehands-dierenpark-light-nights"
+  "bron": "https://www.anwb.nl/eropuit/uitjes-en-tickets/dierentuinen/ouwehands-dierenpark-light-nights",
+  "categorieen": [
+   "buiten",
+   "kinderen"
+  ]
  },
  {
   "id": "kerstfeest-kasteel-amerongen-2026",
@@ -19,7 +23,13 @@
   "omschrijving": "Het kasteel en de tuin staan in kerstsfeer met versierde bomen in elke kamer, kerstverhalen van gidsen en antieke kerststallen in de wijnkelder. Gesloten op 21, 25, 28 en 31 december en 1 januari; koop je kaartje vooraf online.",
   "url": "https://www.kasteelamerongen.nl/events/kerstfeest-in-het-kasteel/",
   "status": "gepubliceerd",
-  "bron": "https://www.kasteelamerongen.nl/events/kerstfeest-in-het-kasteel/"
+  "bron": "https://www.kasteelamerongen.nl/events/kerstfeest-in-het-kasteel/",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen",
+   "rustig"
+  ]
  },
  {
   "id": "lichtjestocht-kerstkasteel-amerongen-2026",
@@ -30,7 +40,12 @@
   "omschrijving": "Op 19, 22 en 23 december lopen kinderen van 5 tot 10 jaar met een lantaarntje door het donkere kasteel in kerstsfeer. Start om 17.30 uur, zonder ouders; plaatsen zijn beperkt.",
   "url": "https://www.kasteelamerongen.nl/events/lichtjestocht-kerstkasteel-2026-19dec/",
   "status": "gepubliceerd",
-  "bron": "https://www.kasteelamerongen.nl/events/lichtjestocht-kerstkasteel-2026-19dec/"
+  "bron": "https://www.kasteelamerongen.nl/events/lichtjestocht-kerstkasteel-2026-19dec/",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen"
+  ]
  },
  {
   "id": "aladdin-musical-junushoff-2026",
@@ -41,7 +56,12 @@
   "omschrijving": "Familievoorstelling van Van Hoorne Studios over Aladdin, met voorstellingen om 12.30 en 15.00 uur.",
   "url": "https://www.dagjeweg.nl/activiteit/37933729/Aladdin-De-Musical",
   "status": "gepubliceerd",
-  "bron": "https://www.dagjeweg.nl/kalender/wageningen/kerstvakantie"
+  "bron": "https://www.dagjeweg.nl/kalender/wageningen/kerstvakantie",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen"
+  ]
  },
  {
   "id": "wageningen-lights-2026",
@@ -52,6 +72,11 @@
   "omschrijving": "Licht- en lasershow op de Markt om oudejaarsavond te vieren, van 18.00 tot 19.00 uur.",
   "url": "https://www.dagjeweg.nl/activiteit/37986034/Wageningen-Lights",
   "status": "gepubliceerd",
-  "bron": "https://www.dagjeweg.nl/kalender/wageningen/kerstvakantie"
+  "bron": "https://www.dagjeweg.nl/kalender/wageningen/kerstvakantie",
+  "categorieen": [
+   "buiten",
+   "kinderen",
+   "jongeren"
+  ]
  }
 ]
