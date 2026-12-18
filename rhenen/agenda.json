@@ -9,5 +9,49 @@
   "url": "https://www.ouwehand.nl/",
   "status": "gepubliceerd",
   "bron": "https://www.anwb.nl/eropuit/uitjes-en-tickets/dierentuinen/ouwehands-dierenpark-light-nights"
+ },
+ {
+  "id": "kerstfeest-kasteel-amerongen-2026",
+  "titel": "Kerstfeest in Kasteel Amerongen",
+  "van": "2026-12-17",
+  "tot": "2027-01-03",
+  "plaats": "Kasteel Amerongen, Amerongen",
+  "omschrijving": "Het kasteel en de tuin staan in kerstsfeer met versierde bomen in elke kamer, kerstverhalen van gidsen en antieke kerststallen in de wijnkelder. Gesloten op 21, 25, 28 en 31 december en 1 januari; koop je kaartje vooraf online.",
+  "url": "https://www.kasteelamerongen.nl/events/kerstfeest-in-het-kasteel/",
+  "status": "gepubliceerd",
+  "bron": "https://www.kasteelamerongen.nl/events/kerstfeest-in-het-kasteel/"
+ },
+ {
+  "id": "lichtjestocht-kerstkasteel-amerongen-2026",
+  "titel": "Lichtjestocht in het Kerstkasteel",
+  "van": "2026-12-19",
+  "tot": "2026-12-23",
+  "plaats": "Kasteel Amerongen, Amerongen",
+  "omschrijving": "Op 19, 22 en 23 december lopen kinderen van 5 tot 10 jaar met een lantaarntje door het donkere kasteel in kerstsfeer. Start om 17.30 uur, zonder ouders; plaatsen zijn beperkt.",
+  "url": "https://www.kasteelamerongen.nl/events/lichtjestocht-kerstkasteel-2026-19dec/",
+  "status": "gepubliceerd",
+  "bron": "https://www.kasteelamerongen.nl/events/lichtjestocht-kerstkasteel-2026-19dec/"
+ },
+ {
+  "id": "aladdin-musical-junushoff-2026",
+  "titel": "Aladdin De Musical",
+  "van": "2026-12-29",
+  "tot": "2026-12-29",
+  "plaats": "Theater Junushoff, Wageningen",
+  "omschrijving": "Familievoorstelling van Van Hoorne Studios over Aladdin, met voorstellingen om 12.30 en 15.00 uur.",
+  "url": "https://www.dagjeweg.nl/activiteit/37933729/Aladdin-De-Musical",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/kalender/wageningen/kerstvakantie"
+ },
+ {
+  "id": "wageningen-lights-2026",
+  "titel": "Wageningen Lights",
+  "van": "2026-12-31",
+  "tot": "2026-12-31",
+  "plaats": "Markt, Wageningen",
+  "omschrijving": "Licht- en lasershow op de Markt om oudejaarsavond te vieren, van 18.00 tot 19.00 uur.",
+  "url": "https://www.dagjeweg.nl/activiteit/37986034/Wageningen-Lights",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/kalender/wageningen/kerstvakantie"
  }
 ]
