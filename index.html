@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rhenen heeft alles</title>
+<meta name="claude:search" content="Vakantiegids voor de bossen van de Utrechtse Heuvelrug rond Rhenen en Veenendaal, met een agenda, dagelijkse tips en de vakantieparken in de buurt. Bovenaan staat een groot getekend bos met zonlicht dat tussen de bomen valt, in diepe groentinten met warm licht. Lijkt op de website van een toeristisch bureau of een reisgids.">
+<meta name="description" content="Vakantie in de bossen van de Utrechtse Heuvelrug: Rhenen, Veenendaal, de vakantieparken, de agenda en elke dag een nieuwe tip.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f4ee,#0b1a14);--ink:light-dark(#16241d,#eef1ea);--soft:light-dark(#4f5d55,#aab8ae);
+--woud:#0f2a1f;--mos:#2f5a3d;--licht:#f2c879;--line:light-dark(#dcdcd0,#21352b);--card:light-dark(#ffffff,#12241c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0 0 .45em}
+h1{font-size:clamp(44px,7vw,84px);font-weight:500}
+h2{font-size:clamp(34px,4.4vw,52px);font-weight:500}
+h3{font-size:26px}
+a{color:inherit}
+p{margin:0 0 1em;max-width:66ch}
+svg{display:block;max-width:100%}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kop{font-size:16px;font-weight:600;color:var(--mos);margin:0 0 10px}
+header{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+header .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:16px max(5vw,16px)}
+.logo{font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-weight:600;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:2px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:16px}
+nav a:hover,nav a:focus-visible{background:rgb(255 255 255/.16);outline:none}
+.hero{position:relative;background:var(--woud);color:#fff;min-height:min(92vh,820px);display:grid;align-items:end;overflow:hidden}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .txt{position:relative;padding:120px max(5vw,16px) clamp(40px,7vw,96px);max-width:1240px;margin:0 auto;width:100%}
+.hero .txt>*{max-width:760px}
+.hero p{font-size:20px;color:#eef0e4;text-shadow:0 1px 12px rgb(0 0 0/.5)}
+.hero h1{text-shadow:0 2px 24px rgb(0 0 0/.45)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--licht);color:#1b1408}
+.btn.alt{background:rgb(255 255 255/.12);color:#fff;box-shadow:inset 0 0 0 1.5px rgb(255 255 255/.6)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--licht);outline-offset:3px}
+.twee{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px;margin-top:36px}
+.stad{background:var(--card);border-radius:22px;overflow:hidden}
+.stad svg{width:100%;height:auto}
+.stad div{padding:26px 28px 30px}
+.stad p{color:var(--soft);margin:0}
+.parken{background:var(--woud);color:#f1efe4}
+.parken .kop{color:var(--licht)}
+.parken>.wrap>p{color:#cfd8cc;font-size:19px}
+.park{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:0;background:#163a2b;border-radius:24px;overflow:hidden;margin-top:28px}
+.park:nth-of-type(even){grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+.park:nth-of-type(even) svg{order:2}
+.park svg{width:100%;height:100%;min-height:260px}
+.park div{padding:clamp(24px,4vw,48px);align-self:center}
+.park p{color:#cfd8cc}
+.park a.btn{margin-top:8px}
+@media(max-width:760px){.park,.park:nth-of-type(even){grid-template-columns:1fr}.park:nth-of-type(even) svg{order:0}.park svg{min-height:200px}}
+.head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.head p{color:var(--soft);margin:0}
+.ag{border-top:1.5px solid var(--ink)}
+.ag article{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:22px;align-items:start;padding:22px 0;border-bottom:1px solid var(--line)}
+.dt{font-family:"Cormorant Garamond",Georgia,serif;line-height:.95}
+.dt b{display:block;font-size:48px;color:var(--mos);font-weight:600}
+.dt span{font-family:Karla,sans-serif;font-size:15px;color:var(--soft)}
+.ag h3{margin:0 0 4px}
+.ag .pl{color:var(--soft);font-size:15px;margin:0 0 6px}
+.ag p{margin:0}
+.ag a.more{font-weight:600;font-size:15px;white-space:nowrap}
+@media(max-width:600px){.ag article{grid-template-columns:64px minmax(0,1fr);gap:14px}.ag a.more{grid-column:2}.dt b{font-size:36px}}
+.empty{color:var(--soft);padding:18px 0}
+.blog{background:light-dark(#e9eadf,#0f2219)}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:24px}
+.post{display:flex;flex-direction:column;background:var(--card);border-radius:20px;overflow:hidden;text-decoration:none}
+.post svg,.post img.foto{width:100%;height:170px}
+.post div{padding:22px 24px 26px}
+.post time{font-size:14px;color:var(--soft)}
+.post h3{margin:6px 0 8px;font-size:25px}
+.post p{color:var(--soft);margin:0}
+.post:hover h3{text-decoration:underline;text-decoration-thickness:1px}
+footer{background:#08150f;color:#c5cfc6}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
+footer h3{color:#fff;font-size:24px}
+footer a{color:#fff}
+footer p{font-size:16px}
+#artview{padding-top:120px}
+.arthead{position:relative;background:var(--woud);color:#fff;overflow:hidden}
+.art{max-width:740px;margin:0 auto}
+.art .back{display:inline-block;margin-bottom:24px;font-weight:600}
+.art time{color:var(--soft)}
+.art h1{font-size:clamp(38px,5.4vw,60px);margin-top:8px}
+.art .lead{font-size:21px;color:var(--soft)}
+.art h2{font-size:32px;margin-top:1.3em}
+.art .src{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:16px}
+.art .src ul{padding-left:18px}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+#artview{background:var(--bg)}
+#artview~footer{}
+.solo header{position:static;background:var(--woud)}
+img.foto{display:block;width:100%;height:100%;object-fit:cover}.hero img.foto{position:absolute;inset:0}.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(rgb(0 0 0/.35),transparent 40%,rgb(0 0 0/.55));pointer-events:none}.hero .txt{z-index:1}.stad img.foto{aspect-ratio:2/1;height:auto}.park img.foto{min-height:260px}
+.doen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px;margin-top:28px}
+.doen article{background:var(--card);border-radius:20px;overflow:hidden}
+.doen img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.doen div{padding:20px 22px 24px}
+.doen h3{margin:0 0 6px}
+.doen p{margin:0;font-size:16px;color:var(--soft)}
+#ontdek{background:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 26px}
+.chips .fl{font-size:15px;color:var(--soft);margin:0 4px 0 0}
+.chips .fl+.chip{margin-left:0}
+.chips .sep{flex-basis:100%;height:0}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Karla,system-ui,sans-serif;cursor:pointer}
+.chip:hover{border-color:var(--mos)}
+.chip[aria-pressed=true]{background:var(--mos);border-color:var(--mos);color:#fff}
+.chip:focus-visible{outline:3px solid var(--licht);outline-offset:2px}
+.chip.wis{background:transparent;border-style:dashed}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.tags span{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:light-dark(#e6ebe2,#1d3328);color:var(--mos)}
+:root[data-theme=dark] .tags span,.parken .tags span{color:#cfe3d3}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tags span{color:#cfe3d3}}
+.doen button.chip{margin-top:14px}
+#menuknop{display:none;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgb(255 255 255/.6);background:rgb(0 0 0/.25);color:#fff;font:600 16px Karla,system-ui,sans-serif;cursor:pointer}
+#menuknop:focus-visible{outline:3px solid var(--licht);outline-offset:2px}
+@media(max-width:760px){
+ header .wrap{flex-wrap:nowrap;position:relative}
+ .logo{font-size:24px;line-height:1.1}
+ #menuknop{display:inline-flex;align-items:center;flex:none}
+ nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--woud);padding:6px max(5vw,16px) 14px;box-shadow:0 10px 24px rgb(0 0 0/.3)}
+ header.open nav{display:flex}
+ nav a{padding:12px 4px;font-size:18px;border-bottom:1px solid rgb(255 255 255/.12)}
+ .hero{min-height:auto}
+ .hero .txt{padding-top:110px;padding-bottom:40px}
+ .hero h1{font-size:clamp(40px,11vw,56px);line-height:1.04}
+ .hero p{font-size:18px}
+ .hero::after{background:linear-gradient(rgb(0 0 0/.45),rgb(0 0 0/.35) 50%,rgb(0 0 0/.6))}
+ .btns .btn{width:100%;justify-content:center}
+}
+.solo #artview{padding-top:clamp(28px,4vw,64px)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header id="hdr"><div class="wrap">
+<a class="logo" href="#top">Rhenen heeft alles</a>
+<button id="menuknop" type="button" aria-expanded="false" aria-controls="hoofdmenu">Menu</button>
+<nav id="hoofdmenu" aria-label="Hoofdmenu"><a href="#steden">Rhenen en Veenendaal</a><a href="#parken">Vakantieparken</a><a href="#ontdek">Ontdek</a><a href="#agenda">Agenda</a><a href="#blog">Tips</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="home">
+<section class="hero" id="top">
+<svg id="bos" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+<div class="txt">
+<h1>Vakantie in de bossen van de Heuvelrug</h1>
+<p>Rhenen en Veenendaal liggen aan de rand van de bossen van de Utrechtse Heuvelrug. Hier vind je wat er te doen is, waar je wandelt en fietst, en welke vakantieparken er tussen de bomen liggen.</p>
+<div class="btns"><a class="btn" href="#parken">Bekijk de vakantieparken</a><a class="btn alt" href="#agenda">Wat is er te doen</a></div>
+</div>
+</section>
+
+<section class="band" id="steden"><div class="wrap">
+<p class="kop">Twee steden, één bos</p>
+<h2>Rhenen en Veenendaal</h2>
+<p>Allebei liggen ze aan de voet van de Utrechtse Heuvelrug. Je hebt het bos voor de deur en een stad om de hoek.</p>
+<div class="twee">
+<div class="stad"><svg id="rhenen" viewBox="0 0 600 300" aria-label="Rhenen: de Cuneratoren boven de daken, met de Rijn op de voorgrond" role="img"></svg><div><h3>Rhenen</h3><p>Een oud stadje op de rand van de Grebbeberg, met de Cuneratoren als baken. Beneden stroomt de Rijn langs natuurgebied De Blauwe Kamer, en aan de Grebbeweg ligt Ouwehands Dierenpark.</p></div></div>
+<div class="stad"><svg id="veenendaal" viewBox="0 0 600 300" aria-label="Veenendaal: een winkelstraat met lichtjes en bomen" role="img"></svg><div><h3>Veenendaal</h3><p>De grotere buurstad, met een uitgebreid winkelcentrum en restaurants. Handig voor een middag shoppen of als het regent, en de bossen van de Heuvelrug liggen er pal naast.</p></div></div>
+</div>
+</div></section>
+
+<section class="band parken" id="parken"><div class="wrap">
+<p class="kop">Overnachten tussen de bomen</p>
+<h2>De vakantieparken</h2>
+<p>Je slaapt niet aan de rand van het bos, maar er middenin. Twee parken liggen hier op de Heuvelrug.</p>
+<div class="park"><svg id="p1" viewBox="0 0 700 420" preserveAspectRatio="xMidYMid slice" aria-label="Lodge met verlichte ramen tussen dennenbomen" role="img"></svg><div><h3>De Thijmse Berg</h3><p>Vakantiepark in Rhenen, op de helling van de Heuvelrug. Lodges en bungalows tussen het groen, met de Grebbeberg en Ouwehands op korte afstand.</p><a class="btn" href="https://www.landal.nl/parken/de-thijmse-berg">Bekijk De Thijmse Berg</a></div></div>
+<div class="park"><svg id="p2" viewBox="0 0 700 420" preserveAspectRatio="xMidYMid slice" aria-label="Huisjes in het bos bij ochtendlicht" role="img"></svg><div><h3>Soof Heuvelrug</h3><p>Vakantiepark in de bossen van de Utrechtse Heuvelrug. Een plek om tot rust te komen, met wandel- en fietspaden vanaf de voordeur.</p><a class="btn" href="https://www.landal.nl/parken/soof-heuvelrug">Bekijk Soof Heuvelrug</a></div></div>
+</div></section>
+
+<section class="band" id="ontdek"><div class="wrap">
+<p class="kop">Wat ga je doen?</p>
+<h2>Ontdek de Heuvelrug</h2>
+<div class="doen" id="doen"></div>
+</div></section>
+
+<section class="band" id="agenda"><div class="wrap">
+<div class="head"><div><p class="kop">De komende weken</p><h2>Agenda</h2></div><p id="agcount"></p></div>
+<div class="chips" id="f1" role="group" aria-label="Filter de agenda"></div>
+<div class="ag" id="aglist"></div>
+<p class="note">Data en tijden kunnen wijzigen. Kijk voor je gaat altijd even bij de organisator.</p>
+</div></section>
+
+<section class="band blog" id="blog"><div class="wrap">
+<div class="head"><div><p class="kop">Elke dag een nieuwe tip</p><h2>Tips en nieuws</h2></div></div>
+<div class="chips" id="f2" role="group" aria-label="Filter de tips"></div>
+<div class="posts" id="posts"></div>
+</div></section>
+</main>
+
+<main id="artview" class="band" hidden><article class="art" id="art"></article></main>
+
+<footer class="band" id="contact"><div class="wrap">
+<div><h3>Rhenen heeft alles</h3><p>Een onafhankelijke vakantiegids voor Rhenen, Veenendaal en de Utrechtse Heuvelrug. De agenda en de tips worden elke dag bijgewerkt.</p></div>
+<div><h3>Contact</h3><p>Tip, correctie of een evenement dat ontbreekt? Mail naar <a href="mailto:rhenenheeftalles@gmail.com">rhenenheeftalles@gmail.com</a></p></div>
+<div><h3>Gemaakt door</h3><p><a href="https://countmedia.nl">CountMedia</a>, Veenendaal</p><p>De sfeerbeelden op deze site zijn met AI gemaakt en tonen geen bestaande plekken.</p></div>
+</div></footer>
+
+<script>window.RHA_DATA={"agenda": [{"id": "light-nights-2026", "titel": "Light Nights: Magical Creatures", "van": "2026-10-17", "tot": "2027-02-27", "plaats": "Ouwehands Dierenpark, Rhenen", "omschrijving": "Als de dieren gaan slapen, verandert de dierentuin in een wereld vol lichtfiguren. Alleen op bepaalde avonden; reserveer vooraf.", "url": "https://www.ouwehand.nl/", "status": "gepubliceerd", "bron": "https://www.anwb.nl/eropuit/uitjes-en-tickets/dierentuinen/ouwehands-dierenpark-light-nights", "categorieen": ["buiten", "kinderen"]}, {"id": "kerstfeest-kasteel-amerongen-2026", "titel": "Kerstfeest in Kasteel Amerongen", "van": "2026-12-17", "tot": "2027-01-03", "plaats": "Kasteel Amerongen, Amerongen", "omschrijving": "Het kasteel en de tuin staan in kerstsfeer met versierde bomen in elke kamer, kerstverhalen van gidsen en antieke kerststallen in de wijnkelder. Gesloten op 21, 25, 28 en 31 december en 1 januari; koop je kaartje vooraf online.", "url": "https://www.kasteelamerongen.nl/events/kerstfeest-in-het-kasteel/", "status": "gepubliceerd", "bron": "https://www.kasteelamerongen.nl/events/kerstfeest-in-het-kasteel/", "categorieen": ["binnen", "cultuur", "kinderen", "rustig"]}, {"id": "lichtjestocht-kerstkasteel-amerongen-2026", "titel": "Lichtjestocht in het Kerstkasteel", "van": "2026-12-19", "tot": "2026-12-23", "plaats": "Kasteel Amerongen, Amerongen", "omschrijving": "Op 19, 22 en 23 december lopen kinderen van 5 tot 10 jaar met een lantaarntje door het donkere kasteel in kerstsfeer. Start om 17.30 uur, zonder ouders; plaatsen zijn beperkt.", "url": "https://www.kasteelamerongen.nl/events/lichtjestocht-kerstkasteel-2026-19dec/", "status": "gepubliceerd", "bron": "https://www.kasteelamerongen.nl/events/lichtjestocht-kerstkasteel-2026-19dec/", "categorieen": ["binnen", "cultuur", "kinderen"]}, {"id": "aladdin-musical-junushoff-2026", "titel": "Aladdin De Musical", "van": "2026-12-29", "tot": "2026-12-29", "plaats": "Theater Junushoff, Wageningen", "omschrijving": "Familievoorstelling van Van Hoorne Studios over Aladdin, met voorstellingen om 12.30 en 15.00 uur.", "url": "https://www.dagjeweg.nl/activiteit/37933729/Aladdin-De-Musical", "status": "gepubliceerd", "bron": "https://www.dagjeweg.nl/kalender/wageningen/kerstvakantie", "categorieen": ["binnen", "cultuur", "kinderen"]}, {"id": "wageningen-lights-2026", "titel": "Wageningen Lights", "van": "2026-12-31", "tot": "2026-12-31", "plaats": "Markt, Wageningen", "omschrijving": "Licht- en lasershow op de Markt om oudejaarsavond te vieren, van 18.00 tot 19.00 uur.", "url": "https://www.dagjeweg.nl/activiteit/37986034/Wageningen-Lights", "status": "gepubliceerd", "bron": "https://www.dagjeweg.nl/kalender/wageningen/kerstvakantie", "categorieen": ["buiten", "kinderen", "jongeren"]}], "blog": [{"slug": "kerst-op-kasteel-amerongen", "titel": "Kerst op Kasteel Amerongen: lichtjes, kerstbomen en een speurtocht vol katten en muizen", "datum": "2026-12-18", "status": "gepubliceerd", "samenvatting": "Tot en met 3 januari staat Kasteel Amerongen in kerstsfeer. Een warm binnenuitje voor de kerstvakantie, met een speurboekje voor kinderen.", "inhoud": ["Zoek je in de kerstvakantie een uitje dat binnen is en toch feestelijk voelt? Kasteel Amerongen, aan de Drostestraat 20 in Amerongen, staat van 17 december 2026 tot en met 3 januari 2027 helemaal in kerstsfeer.", "## Wat je ziet", "In elke kamer staan versierde kerstbomen en boeketten, en gidsen vertellen er kerstverhalen. In de wijnkelder is een tentoonstelling met antieke kerststallen, en ook de tuinroute is versierd. Dit jaar hebben vrijwilligers katten en muizen gemaakt die door het hele huis te vinden zijn, als knipoog naar zeventig jaar dierenasiel De Hazenberg.", "## Met kinderen", "Kinderen kunnen met een speurboekje de katten en muizen zoeken. Wie het af heeft, krijgt in de kasteelwinkel een klein kerstcadeautje. Voor kinderen van 5 tot 10 jaar is er op 19, 22 en 23 december een lichtjestocht met een lantaarntje door het donkere kasteel. Die begint om 17.30 uur, duurt drie kwartier tot een uur en kost 10 euro per kind. Ouders lopen niet mee.", "## Praktisch", "Het kasteel is open van 11.00 tot 17.00 uur; na 16.00 uur kun je niet meer naar binnen. Het is niet elke dag open: op 21, 25, 28 en 31 december en op 1 januari is het dicht. Er mogen maar beperkt bezoekers tegelijk binnen, dus koop je kaartje vooraf online. Ook met een Museumkaart betaal je voor deze kerstopenstelling 2,50 euro extra."], "bronnen": [{"naam": "Kasteel Amerongen: Kerstfeest in het kasteel", "url": "https://www.kasteelamerongen.nl/events/kerstfeest-in-het-kasteel/"}, {"naam": "Kasteel Amerongen: Lichtjestocht in het Kerstkasteel", "url": "https://www.kasteelamerongen.nl/events/lichtjestocht-kerstkasteel-2026-19dec/"}, {"naam": "DagjeWeg: Kerstfeest op het Kasteel", "url": "https://www.dagjeweg.nl/activiteit/37968378/Kerstfeest-op-het-Kasteel"}], "categorieen": ["binnen", "cultuur", "kinderen", "rustig"]}, {"slug": "winterwandeling-grebbeberg-blauwe-kamer", "titel": "Winterwandeling: van de Grebbeberg naar de Blauwe Kamer", "datum": "2026-12-18", "status": "gepubliceerd", "samenvatting": "Een wandeling van een paar uur met bos, uitzicht over de Rijn en wilde paarden in de uiterwaarden. Ideaal voor een frisse winterdag.", "inhoud": ["Op een heldere of juist mistige winterdag is dit een van de mooiste wandelingen rond Rhenen. Je loopt door het beukenbos van de Grebbeberg omhoog en kijkt vanaf de rand uit over de Rijn en natuurgebied De Blauwe Kamer.", "## Over de Grebbeberg", "IVN Veenendaal-Rhenen heeft een route van 7 kilometer die begint bij de parkeerplaats achter Grand Café Cunera, vlak bij station Rhenen. Onderweg kom je langs het monument waar elk jaar op 4 mei kransen worden gelegd voor de gesneuvelden van mei 1940, en zie je het ecoduct over de weg. Wie meer over die geschiedenis wil weten, loopt even binnen bij het Ereveld Grebbeberg.", "## Naar beneden, de Blauwe Kamer in", "Aan de voet van de berg ligt De Blauwe Kamer, waar de Rijn sinds het weghalen van de zomerdijk vrij spel heeft. Utrechts Landschap heeft er een gemarkeerd rondje van 3 kilometer. Met wat geluk zie je de wilde konikpaarden. Honden zijn hier niet toegestaan, ook niet aangelijnd, en na regen is het er nat: trek stevige schoenen of laarzen aan.", "## Tip", "Combineer beide routes en sluit af met pannenkoeken aan de rand van het Grebbebos of een warme chocolademelk in het centrum van Rhenen."], "bronnen": [{"naam": "IVN Veenendaal-Rhenen: wandelroute Grebbeberg (pdf)", "url": "https://www.ivn.nl/app/uploads/sites/201/2026/04/Wandelroute-Grebbeberg.pdf"}, {"naam": "Utrechts Landschap: wandelroute Blauwe Kamer (pdf)", "url": "https://www.utrechtslandschap.nl/content/uploads/2022/07/Rivieroeverreservaat-Blauwe-Kamer-2022.pdf"}], "categorieen": ["buiten", "sportief"]}, {"slug": "light-nights-ouwehands", "titel": "Light Nights: Ouwehands Dierenpark verandert in een lichtfestival", "datum": "2026-12-18", "status": "gepubliceerd", "samenvatting": "Tot en met 27 februari 2027 kun je 's avonds door Ouwehands wandelen langs metershoge lichtfiguren. Een mooi winteruitje voor het hele gezin.", "inhoud": ["Als de dieren gaan slapen, gaat in Ouwehands Dierenpark het licht aan. Tijdens Light Nights loop je in het donker door het park langs grote lichtobjecten in allerlei kleuren. Het thema van deze editie is Magical Creatures.", "## Wanneer?", "Light Nights loopt van 17 oktober 2026 tot en met 27 februari 2027, op een aantal avonden per week. Je reserveert vooraf een ticket voor een bepaalde avond. Trek warme kleren aan: je bent de hele tijd buiten.", "## Zo kom je er", "Ouwehands ligt aan de Grebbeweg 111 in Rhenen. Vanaf station Rhenen loop je er in ongeveer een kwartier naartoe, en buslijn 50 stopt voor de ingang. Logeer je op De Thijmse Berg, vraag dan bij het park na of hun korting op Ouwehands-tickets ook voor Light Nights geldt."], "bronnen": [{"naam": "ANWB: Ouwehands Dierenpark Light Nights", "url": "https://www.anwb.nl/eropuit/uitjes-en-tickets/dierentuinen/ouwehands-dierenpark-light-nights"}, {"naam": "NS: Ouwehands Dierenpark", "url": "https://www.ns.nl/spoordeelwinkel/uitjes/ouwehands-dierenpark.html"}, {"naam": "Ouwehands Dierenpark", "url": "https://www.ouwehand.nl/"}], "categorieen": ["buiten", "kinderen"]}]};</script>
+<script>
+{
+const NS='http://www.w3.org/2000/svg';
+/* vaste toevalsgenerator, zodat het bos er altijd hetzelfde uitziet */
+const rng=s=>()=>(s=(s*16807)%2147483647)/2147483647;
+const mix=(a,b,t)=>{const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));const x=p(a),y=p(b);return '#'+x.map((v,i)=>Math.round(v+(y[i]-v)*t).toString(16).padStart(2,'0')).join('')};
+function den(x,base,h,w,c,sh){const tiers=5;let d='';for(let i=0;i<tiers;i++){const t=i/tiers,y0=base-h*t*.92,ww=w*(1-t*.75);d+=`M${x-ww/2} ${y0}Q${x} ${y0-h*.08} ${x+ww/2} ${y0}L${x} ${y0-h*.34}Z`}
+ return `<path d="${d}" fill="${c}"/><path d="M${x} ${base-h}L${x+w/2} ${base}H${x}Z" fill="${sh}" opacity=".35"/>`}
+function loof(x,base,h,w,c,hl){return `<rect x="${x-w*.04}" y="${base-h*.45}" width="${w*.08}" height="${h*.45}" fill="${mix(c,'#000000',.3)}"/><ellipse cx="${x}" cy="${base-h*.6}" rx="${w/2}" ry="${h*.38}" fill="${c}"/><ellipse cx="${x-w*.14}" cy="${base-h*.72}" rx="${w*.28}" ry="${h*.2}" fill="${hl}" opacity=".5"/>`}
+function bos(id,W,H,opt){
+ const el=document.getElementById(id);if(!el)return;const r=rng(opt.seed||7);
+ const sky=opt.sky||['#f7d79a','#9fb9a0'];
+ let s=`<defs><linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sky[1]}"/><stop offset=".7" stop-color="${sky[0]}"/></linearGradient><radialGradient id="${id}z" cx="${opt.sun[0]/W}" cy="${opt.sun[1]/H}" r=".5"><stop offset="0" stop-color="#fff6d8" stop-opacity=".95"/><stop offset=".35" stop-color="#ffe4a0" stop-opacity=".5"/><stop offset="1" stop-color="#ffe4a0" stop-opacity="0"/></radialGradient></defs>`;
+ s+=`<rect width="${W}" height="${H}" fill="url(#${id}s)"/><rect width="${W}" height="${H}" fill="url(#${id}z)"/>`;
+ const L=opt.layers,far=opt.far||'#9fb6a2',near=opt.near||'#0c2219';
+ for(let l=0;l<L;l++){
+  const t=l/(L-1),c=mix(far,near,t),hl=mix(c,'#f2c879',.35),base=H*(opt.top+(.98-opt.top)*t)+(l===L-1?H*.06:0),n=Math.round(opt.n*(1+t*.2));
+  const hBase=H*(.16+t*.5);
+  s+=`<rect x="0" y="${base-2}" width="${W}" height="${H-base+2}" fill="${c}"/>`;
+  for(let i=0;i<n;i++){const x=(i+r()*.8)/n*W*1.08-W*.04,h=hBase*(.7+r()*.6),w=h*(.34+r()*.12);
+   s+=r()<(opt.loof||.3)&&t>.2?loof(x,base+4,h*.8,w*1.6,c,hl):den(x,base+4,h,w,c,mix(c,'#000000',.4))}
+  if(l===Math.floor(L*.45)&&opt.rays){for(let k=0;k<6;k++){const x0=opt.sun[0]+(k-2.5)*40;s+=`<path d="M${x0} ${opt.sun[1]}L${x0-260+k*90} ${H}L${x0-170+k*90} ${H}Z" fill="#fff3cf" opacity="${.07+r()*.06}"/>`}
+   s+=`<rect x="0" y="${base-H*.08}" width="${W}" height="${H*.12}" fill="#e8ead2" opacity=".18"/>`}
+ }
+ if(opt.pad){s+=`<path d="M${W*.52} ${H}C${W*.5} ${H*.9} ${W*.56} ${H*.86} ${W*.55} ${H*.8} L${W*.565} ${H*.8}C${W*.6} ${H*.86} ${W*.66} ${H*.92} ${W*.72} ${H}Z" fill="#b9935c" opacity=".55"/>`}
+ if(opt.extra)s+=opt.extra;
+ s+=`<rect width="${W}" height="${H}" fill="url(#${id}g)" />`;
+ s=s.replace('</defs>',`<linearGradient id="${id}g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="${opt.shadeTop||0}"/><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="${opt.shade||0}"/></linearGradient></defs>`);
+ el.innerHTML=s;
+}
+bos('bos',1600,900,{seed:11,layers:6,n:26,top:.42,sun:[1080,330],rays:true,loof:.35,shade:.55,shadeTop:.35,sky:['#f9d996','#8fae9a']});
+const lodge=(x,y,s,glow)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-80 0V-70H80V0Z" fill="#5a3b22"/><path d="M0 -70H80V0H0Z" fill="#3e2816"/><path d="M-100 -66L0 -140 100 -66Z" fill="#2b2a26"/><path d="M0 -140L100 -66H0Z" fill="#1c1b18"/><rect x="-62" y="-54" width="44" height="40" fill="${glow}"/><rect x="14" y="-54" width="50" height="40" fill="${glow}"/><rect x="-62" y="-54" width="44" height="40" fill="none" stroke="#2a1a0e" stroke-width="4"/><rect x="14" y="-54" width="50" height="40" fill="none" stroke="#2a1a0e" stroke-width="4"/><path d="M-120 4H120" stroke="#2e2a20" stroke-width="8"/></g>`;
+bos('p1',700,420,{seed:3,layers:4,n:12,top:.2,sun:[520,90],loof:.2,far:'#6f8f7a',near:'#0f2a1f',sky:['#f3c27a','#3c5d5a'],shade:.25,extra:lodge(330,380,1.05,'#ffd27a')+`<ellipse cx="330" cy="392" rx="200" ry="14" fill="#000" opacity=".25"/>`});
+bos('p2',700,420,{seed:19,layers:4,n:11,top:.22,sun:[160,110],rays:true,loof:.5,far:'#a7bea2',near:'#163a2b',sky:['#fbe2a8','#b7cdb4'],shade:.2,extra:lodge(250,386,.7,'#ffe3a1')+lodge(500,392,.85,'#ffd88a')});
+/* Rhenen: toren, daken, rivier */
+(()=>{let s=`<defs><linearGradient id="rs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dbcc4"/><stop offset="1" stop-color="#f4d4a4"/></linearGradient><linearGradient id="rw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9b48c"/><stop offset="1" stop-color="#3f6f7a"/></linearGradient></defs><rect width="600" height="300" fill="url(#rs)"/>`;
+ s+=`<path d="M0 170C120 110 260 120 340 150S520 130 600 140V300H0z" fill="#5f8169"/><path d="M0 190C100 150 200 150 300 175S480 160 600 170V300H0z" fill="#355c44"/>`;
+ const r=rng(5);for(let i=0;i<22;i++){const x=i*28+r()*10;s+=den(x,190+r()*8,40+r()*30,22,'#2c4f3a','#000')}
+ s+=`<g><path d="M300 222V92l14-22 14 22v130z" fill="#b8644a"/><path d="M314 70l14 22v130h-14z" fill="#8c4632"/><path d="M314 40l-8 30h16z" fill="#4a3a33"/><g fill="#3a221a"><rect x="306" y="108" width="6" height="18" rx="3"/><rect x="316" y="108" width="6" height="18" rx="3"/><rect x="306" y="150" width="6" height="18" rx="3"/><rect x="316" y="150" width="6" height="18" rx="3"/></g></g>`;
+ const roofs=[[200,'#c9a98a'],[240,'#dbc0a2'],[360,'#d2b597'],[400,'#c4a184'],[440,'#d9bea0']];
+ roofs.forEach(([x,c],i)=>{const h=34+(i%2)*10;s+=`<path d="M${x} 224v-${h}h36v${h}z" fill="${c}"/><path d="M${x-4} ${226-h}l22-20 22 20z" fill="#6b3a2a"/><rect x="${x+8}" y="${236-h}" width="8" height="10" fill="#f6d68f"/>`});
+ s+=`<rect y="222" width="600" height="8" fill="#47604f"/><rect y="230" width="600" height="70" fill="url(#rw)"/><rect x="304" y="232" width="20" height="40" fill="#8c4632" opacity=".35"/><g stroke="#fff" stroke-opacity=".5" stroke-width="2"><line x1="60" y1="250" x2="130" y2="250"/><line x1="420" y1="262" x2="500" y2="262"/><line x1="200" y1="282" x2="250" y2="282"/></g>`;
+ document.getElementById('rhenen').innerHTML=s})();
+/* Veenendaal: winkelstraat met lichtjes */
+(()=>{let s=`<defs><linearGradient id="vs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d4a52"/><stop offset="1" stop-color="#c98f6a"/></linearGradient></defs><rect width="600" height="300" fill="url(#vs)"/>`;
+ const r=rng(9);for(let i=0;i<16;i++){const x=i*40+r()*10;s+=den(x,150,50+r()*30,26,'#1f3a2e','#000')}
+ const g=[[20,110,'#a7714f'],[110,130,'#8f5e44'],[220,120,'#b88462'],[320,140,'#94604a'],[440,115,'#a9765a'],[530,130,'#8a5a40']];
+ g.forEach(([x,h,c],i)=>{s+=`<path d="M${x} 250V${250-h}h${i===5?70:100}V250z" fill="${c}"/><path d="M${x} ${250-h}l${(i===5?70:100)/2} -26 ${(i===5?70:100)/2} 26z" fill="#4a2e22"/>`;
+  for(let k=0;k<3;k++)s+=`<rect x="${x+12+k*28}" y="${262-h+20}" width="16" height="20" fill="#ffd98f" opacity=".9"/>`;
+  s+=`<rect x="${x+10}" y="206" width="${i===5?50:80}" height="34" fill="#ffe3a8"/>`});
+ s+=`<path d="M0 250H600V300H0z" fill="#3d3a36"/><path d="M0 250H600" stroke="#6d665e" stroke-width="3"/>`;
+ let lights='';for(let x=0;x<600;x+=16){const y=96+Math.sin(x/95)*10;lights+=`<circle cx="${x}" cy="${y}" r="3" fill="#fff1b8"/>`}
+ s+=`<path d="M0 96Q150 116 300 96T600 96" fill="none" stroke="#1b1b1b" stroke-width="1"/>`+lights;
+ s+=`<g fill="#1d1d1d"><circle cx="150" cy="226" r="7"/><rect x="144" y="232" width="12" height="20" rx="4"/><circle cx="410" cy="224" r="7"/><rect x="404" y="230" width="12" height="22" rx="4"/><circle cx="424" cy="232" r="5"/><rect x="420" y="236" width="9" height="15" rx="3"/></g>`;
+ document.getElementById('veenendaal').innerHTML=s})();
+
+/* Op het eigen domein krijgt elk bericht een echt adres: /blog/naam/ */
+const PATHMODE=/(^|\.)rhenenheeftalles\.nl$/.test(location.hostname);
+const PRE=PATHMODE&&location.pathname!=='/'?'/':'';
+const IMG=PATHMODE?'/img/':'img/';
+if(PRE)document.querySelectorAll('a[href^="#"]').forEach(a=>a.setAttribute('href','/'+a.getAttribute('href')));
+const postHref=s=>PATHMODE?`/blog/${s}/`:`#post-${s}`;
+/* Eigen foto's: staan ze naast de pagina in de map img, dan vervangen ze de tekening */
+const FOTOS={bos:IMG+'bos.jpg',rhenen:IMG+'rhenen.jpg',veenendaal:IMG+'veenendaal.jpg',p1:IMG+'lodge.jpg',p2:IMG+'huisjes.jpg'};
+const KAART=[IMG+'paarden.jpg',IMG+'bos.jpg',IMG+'huisjes.jpg',IMG+'rhenen.jpg',IMG+'lodge.jpg',IMG+'veenendaal.jpg'];
+function foto(id,src){const im=new Image();im.className='foto';im.alt='';im.onload=()=>{const s=document.getElementById(id);if(s)s.replaceWith(im)};im.src=src}
+for(const[id,src]of Object.entries(FOTOS))foto(id,src);
+const DOEN=[
+ ['heide','Wandelen door bos en heide','Over de Heuvelrug lopen gemarkeerde routes door bos en over de heide. Op de Grebbeberg begint er een vlak bij station Rhenen.'],
+ ['mtb','Mountainbiken','Zandpaden, heuvels en boomwortels: de bossen rond Rhenen en Veenendaal zijn populair bij mountainbikers.'],
+ ['paarden','Natuur en dieren','In De Blauwe Kamer aan de voet van de Grebbeberg lopen wilde konikpaarden. Ouwehands Dierenpark ligt aan de Grebbeweg.'],
+ ['cafe','Als het regent','Kasteel Amerongen, het Stadsmuseum in Rhenen of een middag winkelen in Veenendaal, met daarna iets warms om te drinken.']];
+const DOENCAT={heide:'buiten',mtb:'sportief',paarden:'kinderen',cafe:'binnen'};
+document.getElementById('doen').innerHTML=DOEN.map(([f,h,p])=>`<article><img src="${IMG}${f}.jpg" alt="" loading="lazy"><div><h3>${h}</h3><p>${p}</p><button class="chip" type="button" data-zet="${DOENCAT[f]}">Bekijk in de agenda</button></div></article>`).join('');
+const RAW='https://raw.githubusercontent.com/Countmedia/CountMedia-Blog/main/rhenen/';
+const MND=['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec'];
+const MNDL=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?esc(u):'#';
+const now=new Date();const today=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+const pd=s=>{const[y,m,d]=String(s).split('-').map(Number);return{y,m,d}};
+const longDate=s=>{const{y,m,d}=pd(s);return `${d} ${MNDL[m-1]} ${y}`};
+let D={agenda:[],blog:[]};
+const getJSON=async f=>{const r=await fetch(RAW+f,{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();if(!Array.isArray(j))throw 0;return j};
+async function load(){try{const[a,b]=await Promise.all([getJSON('agenda.json'),getJSON('blog.json')]);D={agenda:a,blog:b}}catch(e){if(window.RHA_DATA)D=window.RHA_DATA}}
+{const hd=document.getElementById('hdr'),mk=document.getElementById('menuknop');
+ mk.addEventListener('click',()=>{const o=hd.classList.toggle('open');mk.setAttribute('aria-expanded',o);mk.textContent=o?'Sluiten':'Menu'});
+ document.getElementById('hoofdmenu').addEventListener('click',e=>{if(e.target.closest('a')){hd.classList.remove('open');mk.setAttribute('aria-expanded','false');mk.textContent='Menu'}});}
+const CATS=[['buiten','Buiten'],['binnen','Binnen'],['eten','Eten en drinken'],['sportief','Sportief'],['cultuur','Cultuur en geschiedenis'],['kinderen','Met kinderen'],['jongeren','Jongeren'],['rustig','Rustig aan']];
+const CATNAAM=Object.fromEntries(CATS);
+let SEL=new Set();
+const past=x=>[...SEL].every(c=>(x.categorieen||[]).includes(c));
+const tagsHtml=x=>(x.categorieen||[]).filter(c=>CATNAAM[c]).length?`<div class="tags">${x.categorieen.filter(c=>CATNAAM[c]).map(c=>`<span>${esc(CATNAAM[c])}</span>`).join('')}</div>`:'';
+function renderFilters(){
+ const chip=([id,n])=>`<button class="chip" type="button" data-cat="${id}" aria-pressed="${SEL.has(id)}">${n}</button>`;
+ const html=`<span class="fl">Wat:</span>${CATS.slice(0,5).map(chip).join('')}<span class="sep"></span><span class="fl">Voor wie:</span>${CATS.slice(5).map(chip).join('')}${SEL.size?'<button class="chip wis" type="button" data-wis="1">Wis keuze</button>':''}`;
+ for(const id of ['f1','f2'])document.getElementById(id).innerHTML=html;
+}
+function alles(){renderFilters();renderAgenda();renderPosts()}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.cat){const c=b.dataset.cat;SEL.has(c)?SEL.delete(c):SEL.add(c);alles()}
+ else if(b.dataset.wis){SEL.clear();alles()}
+ else if(b.dataset.zet){SEL=new Set([b.dataset.zet]);alles();document.getElementById('agenda').scrollIntoView()}});
+function renderAgenda(){
+ const all=D.agenda.filter(x=>x.status==='gepubliceerd'&&(x.tot||x.van)>=today).sort((a,b)=>a.van<b.van?-1:1),items=all.filter(past);
+ document.getElementById('agcount').textContent=SEL.size?`${items.length} van ${all.length} activiteiten`:(all.length?`${all.length} ${all.length===1?'activiteit':'activiteiten'} op de planning`:'');
+ document.getElementById('aglist').innerHTML=items.length?items.map(x=>{const lop=x.van<today,s=pd(lop?today:x.van),e=pd(x.tot||x.van);return `<article><div class="dt"><b>${s.d}</b><span>${MND[s.m-1]}${lop?', loopt al':''}</span></div><div><h3>${esc(x.titel)}</h3><p class="pl">${esc(x.plaats)}${x.tot&&x.tot!==x.van?' · tot en met '+e.d+' '+MNDL[e.m-1]:''}</p><p>${esc(x.omschrijving)}</p>${tagsHtml(x)}</div><a class="more" href="${safeUrl(x.url)}">Meer info</a></article>`}).join(''):(SEL.size?'<p class="empty">Niets gevonden met deze keuze. Haal een filter weg om meer te zien.</p>':'<p class="empty">Er staan op dit moment geen activiteiten in de agenda.</p>');
+}
+const posts=()=>D.blog.filter(x=>x.status==='gepubliceerd'&&x.datum<=today);
+const skies=[['#f9d996','#8fae9a'],['#f3c27a','#3c5d5a'],['#fbe2a8','#b7cdb4'],['#efc9a0','#6d8a86']];
+function renderPosts(){
+ const ps=posts().filter(past).slice(0,9);
+ document.getElementById('posts').innerHTML=ps.map((x,i)=>`<a class="post" href="${esc(postHref(x.slug))}"><svg id="pp${i}" viewBox="0 0 660 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg><div><time>${esc(longDate(x.datum))}</time><h3>${esc(x.titel)}</h3><p>${esc(x.samenvatting)}</p>${tagsHtml(x)}</div></a>`).join('')||(SEL.size?'<p class="empty">Geen tips met deze keuze. Haal een filter weg om meer te zien.</p>':'<p class="empty">Nog geen berichten.</p>');
+ ps.forEach((x,i)=>bos('pp'+i,660,300,{seed:31+i*7,layers:4,n:10,top:.3,sun:[150+((i*190)%380),80],loof:.4,sky:skies[i%4],far:'#9db39f',near:'#183a2b',shade:.15}));
+ ps.forEach((x,i)=>foto('pp'+i,KAART[i%KAART.length]));
+}
+function route(){
+ const h=location.hash.slice(1),home=document.getElementById('home'),av=document.getElementById('artview');
+ const m=location.pathname.match(/^\/blog\/([a-z0-9-]+)\/?$/);
+ const slug=m?m[1]:(h.startsWith('post-')?h.slice(5):null);
+ if(slug){const p=posts().find(x=>x.slug===slug);
+  if(p){const body=(p.inhoud||[]).map(t=>t.startsWith('## ')?`<h2>${esc(t.slice(3))}</h2>`:`<p>${esc(t)}</p>`).join('');
+   document.getElementById('art').innerHTML=`<a class="back" href="${PRE}#blog">Terug naar alle tips</a><br><time>${esc(longDate(p.datum))}</time><h1>${esc(p.titel)}</h1>${tagsHtml(p)}<p class="lead">${esc(p.samenvatting)}</p>${body}${(p.bronnen||[]).length?`<div class="src"><b>Bronnen</b><ul>${p.bronnen.map(b=>`<li><a href="${safeUrl(b.url)}">${esc(b.naam)}</a></li>`).join('')}</ul></div>`:''}`;
+   document.title=p.titel+' | Rhenen heeft alles';
+   const md=document.querySelector('meta[name=description]');if(md)md.content=p.samenvatting||'';
+   document.body.classList.add('solo');home.hidden=true;av.hidden=false;scrollTo(0,0);return}
+  if(m){document.getElementById('art').innerHTML=`<a class="back" href="/#blog">Naar alle tips</a><h1>Dit bericht bestaat niet (meer)</h1><p>Misschien is het verplaatst. Bekijk de nieuwste tips op de voorpagina.</p>`;document.body.classList.add('solo');home.hidden=true;av.hidden=false;return}}
+ document.title='Rhenen heeft alles';document.body.classList.remove('solo');av.hidden=true;home.hidden=false;
+ if(h){const el=document.getElementById(h);if(el)el.scrollIntoView()}
+}
+addEventListener('hashchange',route);
+addEventListener('claude:export',e=>e.detail.setRows('#aglist',D.agenda.filter(x=>x.status==='gepubliceerd'&&(x.tot||x.van)>=today).map(x=>({Titel:x.titel,Van:x.van,Tot:x.tot,Plaats:x.plaats,Omschrijving:x.omschrijving,Link:x.url}))));
+load().then(()=>{alles();route()});
+}
+</script>
+</body>
+</html>
