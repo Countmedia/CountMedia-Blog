@@ -78,5 +78,69 @@
    "kinderen",
    "jongeren"
   ]
+ },
+ {
+  "id": "vorstelijke-kerst-huis-doorn-2026",
+  "titel": "Vorstelijke Kerst in Huis Doorn",
+  "van": "2026-12-01",
+  "tot": "2027-01-03",
+  "plaats": "Museum Huis Doorn, Doorn",
+  "omschrijving": "Het museum staat in kerstsfeer met versierde keizerlijke kamers en laat zien hoe Wilhelm II en zijn familie kerst vierden. Er zijn ook workshops en kerstactiviteiten; op maandag gesloten.",
+  "url": "https://www.dagjeweg.nl/activiteit/37921474/Vorstelijke-Kerst",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/kalender/kerstvakantie-utrechtse-heuvelrug",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "rustig"
+  ]
+ },
+ {
+  "id": "helmantel-inlooprondleiding-stadsmuseum-2027-01-08",
+  "titel": "Inlooprondleiding Henk Helmantel",
+  "van": "2027-01-08",
+  "tot": "2027-01-08",
+  "plaats": "Stadsmuseum Rhenen, Rhenen",
+  "omschrijving": "Korte rondleiding van 15.00 tot 15.45 uur door de tentoonstelling over de realistische schilder Henk Helmantel. Ingang aan de Kerkstraat; je hebt een museumkaartje of Museumkaart nodig.",
+  "url": "https://www.dagjeweg.nl/activiteit/37976275/Henk-Helmantel---Inlooprondleiding",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/activiteit/37976275/Henk-Helmantel---Inlooprondleiding",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "rustig"
+  ]
+ },
+ {
+  "id": "101-dalmatiers-junushoff-2027",
+  "titel": "101 Dalmatiërs - De Musical",
+  "van": "2027-01-22",
+  "tot": "2027-01-24",
+  "plaats": "Theater Junushoff, Wageningen",
+  "omschrijving": "Familiemusical over de bekende gevlekte honden, geschikt vanaf 8 jaar, met voorstellingen verspreid over het weekend.",
+  "url": "https://go-kids.nl/arnhem-betuwe-vallei/agenda/101-dalmatiers-8-or-junushoff-wageningen",
+  "status": "gepubliceerd",
+  "bron": "https://go-kids.nl/arnhem-betuwe-vallei/erop-uit/theater-junushoff/agenda",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen"
+  ]
+ },
+ {
+  "id": "musical-zonder-billen-junushoff-2027",
+  "titel": "De Musical Zonder Billen",
+  "van": "2027-01-31",
+  "tot": "2027-01-31",
+  "plaats": "Theater Junushoff, Wageningen",
+  "omschrijving": "Vrolijke familiemusical voor kinderen vanaf 4 jaar, op zondagmiddag om 15.00 uur.",
+  "url": "https://go-kids.nl/arnhem-betuwe-vallei/agenda/de-musical-zonder-billen-4-or-junushoff-wageningen",
+  "status": "gepubliceerd",
+  "bron": "https://go-kids.nl/arnhem-betuwe-vallei/erop-uit/theater-junushoff/agenda",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen"
+  ]
  }
 ]
