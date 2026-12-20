@@ -142,5 +142,84 @@
    "cultuur",
    "kinderen"
   ]
+ },
+ {
+  "id": "introdans-swan-lake-lampegiet-2026-12-23",
+  "titel": "Introdans: Swan Lake",
+  "van": "2026-12-23",
+  "tot": "2026-12-23",
+  "plaats": "Theater Lampegiet, Veenendaal",
+  "omschrijving": "Dansgezelschap Introdans brengt een eigentijdse versie van het Zwanenmeer, bedoeld voor het hele gezin. Aanvang 18.30 uur.",
+  "url": "https://www.dagjeweg.nl/activiteit/37936009/Introdans---Swan-Lake",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/kalender/theater-lampegiet",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen"
+  ]
+ },
+ {
+  "id": "nieuwjaarsduik-veenendaal-2027",
+  "titel": "Nieuwjaarsduik Veenendaal",
+  "van": "2027-01-01",
+  "tot": "2027-01-01",
+  "plaats": "Surfvijver, Sportpark De Groene Velden, Veenendaal",
+  "omschrijving": "Gratis nieuwjaarsduik in de Surfvijver, met daarna soep bij de korfbalvereniging. De datum staat nog onder voorbehoud; kijk vlak van tevoren bij de organisatie.",
+  "url": "https://winkelstadveenendaal.nl/evenementen/nieuwjaarsduik-2026",
+  "status": "gepubliceerd",
+  "bron": "https://go-kids.nl/utrecht-en-amersfoort/blog/nieuwjaarsduiken-in-midden-nederland",
+  "categorieen": [
+   "buiten",
+   "sportief"
+  ]
+ },
+ {
+  "id": "de-kersthaas-lampegiet-2027-01-02",
+  "titel": "De Kersthaas (4+)",
+  "van": "2027-01-02",
+  "tot": "2027-01-02",
+  "plaats": "Theater Lampegiet, Veenendaal",
+  "omschrijving": "Kindervoorstelling naar het prentenboek over de zoon van de Kerstman, die eigenlijk liever de Paashaas zou zijn. Aanvang 14.00 uur.",
+  "url": "https://www.dagjeweg.nl/activiteit/37936011/De-Kersthaas-%284%2B%29---De-Grote-Haay",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/activiteit/37936011/De-Kersthaas-%284%2B%29---De-Grote-Haay",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen"
+  ]
+ },
+ {
+  "id": "mees-kees-husselrace-lampegiet-2027-01-10",
+  "titel": "Mees Kees de husselrace (7+)",
+  "van": "2027-01-10",
+  "tot": "2027-01-10",
+  "plaats": "Theater Lampegiet, Veenendaal",
+  "omschrijving": "Interactieve familiemusical waarin Mees Kees en zijn klas meedoen aan een leeswedstrijd. Aanvang 12.30 uur.",
+  "url": "https://www.dagjeweg.nl/activiteit/37936015/Mees-Kees-de-husselrace-%287%2B%29---Hanneke-Engels%2C-Max-Hameeteman-e.a.",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/activiteit/37936015/Mees-Kees-de-husselrace-%287%2B%29---Hanneke-Engels%2C-Max-Hameeteman-e.a.",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen"
+  ]
+ },
+ {
+  "id": "lunchconcert-wur-2027-01-12",
+  "titel": "Lunchconcert op Wageningen Campus",
+  "van": "2027-01-12",
+  "tot": "2027-01-12",
+  "plaats": "Impulse, Wageningen Campus, Wageningen",
+  "omschrijving": "De gratis lunchconcerten van de universiteit beginnen weer, op dinsdag van 12.30 tot 13.30 uur in Speakers' corner van Impulse. Iedereen is welkom.",
+  "url": "https://www.wur.nl/nl/activiteit/lunchconcert-wur-ensemblenetwork",
+  "status": "gepubliceerd",
+  "bron": "https://www.wur.nl/nl/activiteit/lunchconcert-wur-ensemblenetwork",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "rustig"
+  ]
  }
 ]
