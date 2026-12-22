@@ -299,5 +299,82 @@
    "cultuur",
    "kinderen"
   ]
+ },
+ {
+  "id": "florijn-winterloop-2027-01-02",
+  "titel": "Florijn Winterloop",
+  "van": "2027-01-02",
+  "tot": "2027-01-02",
+  "plaats": "Sportpark de Grift, Woudenberg",
+  "omschrijving": "Hardloopwedstrijd door de bossen van Den Treek met afstanden van 5 en 10 kilometer en 10 Engelse mijl, plus jeugdlopen voor kinderen. Online inschrijven kon tot 20 december; je kunt de lopers ook gewoon komen aanmoedigen.",
+  "url": "https://florijnwinterloop.nl/",
+  "status": "gepubliceerd",
+  "bron": "https://running.life/nl/event/florijn-winterloop",
+  "categorieen": [
+   "buiten",
+   "sportief"
+  ]
+ },
+ {
+  "id": "slagerij-van-kampen-lampegiet-2027-01-14",
+  "titel": "Slagerij van Kampen - Rhythm of Freedom",
+  "van": "2027-01-14",
+  "tot": "2027-01-14",
+  "plaats": "Theater Lampegiet, Veenendaal",
+  "omschrijving": "Voorstelling vol slagwerk en drums van de percussiegroep Slagerij van Kampen.",
+  "url": "https://www.dagjeweg.nl/activiteit/37936017/Slagerij-van-Kampen---Rhythm-of-Freedom",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/activiteit/omgeving-37935958/Veenendaal-lacht---Talent-Night---Diverse-comedians",
+  "categorieen": [
+   "binnen",
+   "cultuur"
+  ]
+ },
+ {
+  "id": "bos-en-vallei-cross-rhenen-2027-02-06",
+  "titel": "Bos en Vallei Cross Circuit - Rhenen",
+  "van": "2027-02-06",
+  "tot": "2027-02-06",
+  "plaats": "Rhenen",
+  "omschrijving": "Crossloop in Rhenen als onderdeel van het Bos en Vallei Cross Circuit, met afstanden van 3, 4, 6 en 10 kilometer.",
+  "url": "https://gotrail.run/trail-running-calendar/netherlands/utrecht/rhenen",
+  "status": "gepubliceerd",
+  "bron": "https://gotrail.run/trail-running-calendar/netherlands/utrecht/rhenen",
+  "categorieen": [
+   "buiten",
+   "sportief"
+  ]
+ },
+ {
+  "id": "klein-klein-vogeltje-lampegiet-2027-02-14",
+  "titel": "Klein, klein vogeltje (4+)",
+  "van": "2027-02-14",
+  "tot": "2027-02-14",
+  "plaats": "Theater Lampegiet, Veenendaal",
+  "omschrijving": "Familievoorstelling van Lloyds Company met hiphop, breakdance en acrobatiek over twee broers die in de tuin kamperen en op avontuur gaan.",
+  "url": "https://www.dagjeweg.nl/activiteit/37936030/Klein%2C-klein-vogeltje-%284%2B%29---Lloyds-Company",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/activiteit/37936030/Klein%2C-klein-vogeltje-%284%2B%29---Lloyds-Company",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen"
+  ]
+ },
+ {
+  "id": "waanzinnige-boomhut-78-junushoff-2027-02-14",
+  "titel": "De Waanzinnige Boomhut van 78 verdiepingen (6+)",
+  "van": "2027-02-14",
+  "tot": "2027-02-14",
+  "plaats": "Theater Junushoff, Wageningen",
+  "omschrijving": "Snelle, beeldende familievoorstelling naar de boeken van Andy Griffiths en Terry Denton, het derde deel van de reeks.",
+  "url": "https://www.junushoff.nl/programma/de-waanzinnige-boomhut-van-78-verdiepingen-6-r3hb",
+  "status": "gepubliceerd",
+  "bron": "https://go-kids.nl/arnhem-betuwe-vallei/agenda/de-waanzinnige-boomhut-van-78-verdiepingen-6-or-theater-junushoff",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen"
+  ]
  }
 ]
