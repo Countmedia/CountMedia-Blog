@@ -1,5 +1,29 @@
 [
   {
+    "slug": "live-decor-veranderen",
+    "titel": "AI verandert het decor terwijl u live bent",
+    "datum": "2026-12-22",
+    "status": "gepubliceerd",
+    "samenvatting": "Het nieuwe AI-model X2.2 past het camerabeeld aan tijdens de uitzending, zonder greenscreen.",
+    "inhoud": [
+      "Een ander decor in een livestream vroeg tot nu toe meestal om een greenscreen of een echte ombouw. Het nieuwe AI-model X2.2 van Xmax AI past het camerabeeld aan tijdens de uitzending. De vertraging is volgens de maker ongeveer 0,2 seconde.",
+      "## Van achtergrond tot kleding",
+      "U beschrijft in tekst wat er anders moet, of geeft een voorbeeldbeeld. Daarmee wisselt u bijvoorbeeld de achtergrond, zonder greenscreen, of haalt u een voorwerp weg. Ook kleding is te vervangen, waarbij logo's volgens de maker scherp blijven.",
+      "## Wat heeft u eraan?",
+      "Denk aan een productpresentatie die live van sfeer wisselt, of een webinar in uw eigen huisstijl. Er is wel een kanttekening: de beloftes komen van de maker zelf. Voor een belangrijke uitzending is vooraf testen dus verstandig. De techniek kan ook gezichten verwisselen. Vraag sprekers daarom om toestemming en vertel kijkers dat er AI is gebruikt."
+    ],
+    "bronnen": [
+      {
+        "naam": "Xmax AI: persbericht over X2.2",
+        "url": "https://www.prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html"
+      },
+      {
+        "naam": "AI Brief: Xmax X2.2",
+        "url": "https://dailyaibrief.com/news/xmax-ai-x2-2-real-time-video-model-FhYlrOTx"
+      }
+    ]
+  },
+  {
     "slug": "ai-muziek-aanpassen",
     "titel": "Eén instrument wijzigen, en de rest van het lied blijft staan",
     "datum": "2026-12-17",
