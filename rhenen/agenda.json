@@ -376,5 +376,22 @@
    "cultuur",
    "kinderen"
   ]
+ },
+ {
+  "id": "friends-on-ice-ede-2026",
+  "titel": "Friends on Ice: overdekte ijsbaan in Ede",
+  "van": "2026-12-05",
+  "tot": "2027-01-16",
+  "plaats": "Raadhuisplein, Ede",
+  "omschrijving": "Overdekte kunstijsbaan midden in het centrum van Ede, met schaatsen voor jong en oud en een curlingbaan. Huurschaatsen zijn ter plekke te krijgen.",
+  "url": "https://www.friendsonice.nl/",
+  "status": "gepubliceerd",
+  "bron": "https://go-kids.nl/arnhem-betuwe-vallei/agenda/friends-on-ice",
+  "categorieen": [
+   "binnen",
+   "sportief",
+   "kinderen",
+   "jongeren"
+  ]
  }
 ]
