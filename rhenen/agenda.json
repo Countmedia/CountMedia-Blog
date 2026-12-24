@@ -393,5 +393,79 @@
    "kinderen",
    "jongeren"
   ]
+ },
+ {
+  "id": "excursie-breeveen-stormpad-leersum-2026-12-30",
+  "titel": "Excursie Breeveen en Stormpad",
+  "van": "2026-12-30",
+  "tot": "2026-12-30",
+  "plaats": "Groene Entree Donderberg, Leersum",
+  "omschrijving": "Met een gids van Utrechts Landschap door het bos dat in 2021 door een storm werd geveld, en zien hoe de natuur zich herstelt. Wandeling van ongeveer vier kilometer; vooraf reserveren.",
+  "url": "https://www.utrechtslandschap.nl/activiteiten/excursie/excursie-breeveen-en-stormpad-leersum",
+  "status": "gepubliceerd",
+  "bron": "https://www.utrechtslandschap.nl/activiteiten/excursie/excursie-breeveen-en-stormpad-leersum",
+  "categorieen": [
+   "buiten",
+   "cultuur"
+  ]
+ },
+ {
+  "id": "excursie-breeveen-stormpad-leersum-2027-01-27",
+  "titel": "Excursie Breeveen en Stormpad",
+  "van": "2027-01-27",
+  "tot": "2027-01-27",
+  "plaats": "Groene Entree Donderberg, Leersum",
+  "omschrijving": "Gidsenwandeling over het Stormpad in het Breeveen, waar je ziet hoe het stormbos weer opgroeit. Ongeveer vier kilometer met een steile klim; vooraf reserveren.",
+  "url": "https://www.utrechtslandschap.nl/activiteiten/excursie/excursie-breeveen-en-stormpad-leersum",
+  "status": "gepubliceerd",
+  "bron": "https://www.utrechtslandschap.nl/activiteiten/excursie/excursie-breeveen-en-stormpad-leersum",
+  "categorieen": [
+   "buiten",
+   "cultuur"
+  ]
+ },
+ {
+  "id": "wandeling-westtop-amerongse-bos-2027-01-16",
+  "titel": "Wandeling westtop Amerongse Bos",
+  "van": "2027-01-16",
+  "tot": "2027-01-16",
+  "plaats": "Bezoekerscentrum Utrechts Landschap, Veenseweg 8, Amerongen",
+  "omschrijving": "Korte gidsenwandeling over hakhout, oude dennen en steile hellingen uit de ijstijd, met halverwege uitzicht over de Nederrijn. Minder geschikt voor jonge kinderen; vooraf reserveren.",
+  "url": "https://www.utrechtslandschap.nl/activiteiten/excursie/wandeling-westtop-amerongse-bos",
+  "status": "gepubliceerd",
+  "bron": "https://www.utrechtslandschap.nl/activiteiten/excursie/wandeling-westtop-amerongse-bos",
+  "categorieen": [
+   "buiten",
+   "rustig"
+  ]
+ },
+ {
+  "id": "amerongse-verwondertocht-2027-01-30",
+  "titel": "Amerongse verwondertocht",
+  "van": "2027-01-30",
+  "tot": "2027-01-30",
+  "plaats": "Bezoekerscentrum De Tabaksschuur, Amerongen",
+  "omschrijving": "Natuurwandeling van ongeveer vier kilometer met een gids; de route verschilt per keer en kan door bos, heuvels of uiterwaarden gaan. Vooraf reserveren.",
+  "url": "https://www.utrechtslandschap.nl/activiteiten/excursie/natuurwandeling-amerongse-bos-2",
+  "status": "gepubliceerd",
+  "bron": "https://www.utrechtslandschap.nl/activiteiten/excursie/natuurwandeling-amerongse-bos-2",
+  "categorieen": [
+   "buiten"
+  ]
+ },
+ {
+  "id": "graven-in-het-amerongse-bos-2027-02-13",
+  "titel": "Graven in het Amerongse Bos",
+  "van": "2027-02-13",
+  "tot": "2027-02-13",
+  "plaats": "Bezoekerscentrum De Tabaksschuur, Amerongen",
+  "omschrijving": "Gidsenwandeling over de geschiedenis van het bos dat de graven van Amerongen rond 1700 lieten aanleggen, en wat daar nog van te zien is. Vooraf reserveren.",
+  "url": "https://www.utrechtslandschap.nl/activiteiten/excursie/graveninhetamerongsebos",
+  "status": "gepubliceerd",
+  "bron": "https://www.utrechtslandschap.nl/activiteiten/excursie/graveninhetamerongsebos",
+  "categorieen": [
+   "buiten",
+   "cultuur"
+  ]
  }
 ]
