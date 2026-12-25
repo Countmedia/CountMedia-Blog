@@ -467,5 +467,66 @@
    "buiten",
    "cultuur"
   ]
+ },
+ {
+  "id": "talent-on-the-move-lampegiet-2027-02-04",
+  "titel": "Talent On The Move (Holland Dance Festival)",
+  "van": "2027-02-04",
+  "tot": "2027-02-04",
+  "plaats": "Theater Lampegiet, Veenendaal",
+  "omschrijving": "Zo'n dertig jonge dansers van Holland Dance Festival en Codarts Rotterdam dansen solo's, duetten en groepsstukken van bekende en nieuwe choreografen. De voorstelling begint om 20.00 uur.",
+  "url": "https://www.holland-dance.com/en/performances/talent-on-the-move-2027",
+  "status": "gepubliceerd",
+  "bron": "https://www.holland-dance.com/en/performances/talent-on-the-move-2027",
+  "categorieen": [
+   "binnen",
+   "cultuur"
+  ]
+ },
+ {
+  "id": "proefkeuken-wc-van-tijd-lampegiet-2027-01-23",
+  "titel": "De Proefkeuken en de WC van tijd (8+)",
+  "van": "2027-01-23",
+  "tot": "2027-01-23",
+  "plaats": "Theater Lampegiet, Veenendaal",
+  "omschrijving": "Familievoorstelling vanaf 8 jaar waarin de makers van De Proefkeuken op tijdreis gaan, met humor en proefjes. Aanvang 18.00 uur.",
+  "url": "https://www.dagjeweg.nl/activiteit/37936022/",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/kalender/amerongen",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen"
+  ]
+ },
+ {
+  "id": "jandino-20-jaar-lampegiet-2027-01-13",
+  "titel": "Jandino: De grote jubileumshow",
+  "van": "2027-01-13",
+  "tot": "2027-01-13",
+  "plaats": "Theater Lampegiet, Veenendaal",
+  "omschrijving": "Cabaretier Jandino viert twintig jaar op het podium met een jubileumshow. Aanvang 19.00 uur.",
+  "url": "https://www.dagjeweg.nl/activiteit/37933249/",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/kalender/amerongen",
+  "categorieen": [
+   "binnen",
+   "cultuur"
+  ]
+ },
+ {
+  "id": "rundfunk-wagyu-lampegiet-2027-01-22",
+  "titel": "Rundfunk: Wagyu (try-out)",
+  "van": "2027-01-22",
+  "tot": "2027-01-22",
+  "plaats": "Theater Lampegiet, Veenendaal",
+  "omschrijving": "Try-out van de nieuwe voorstelling van comedygroep Rundfunk. Aanvang 19.00 uur.",
+  "url": "https://www.dagjeweg.nl/activiteit/37936020/",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/kalender/amerongen",
+  "categorieen": [
+   "binnen",
+   "cultuur"
+  ]
  }
 ]
