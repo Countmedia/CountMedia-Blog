@@ -604,5 +604,66 @@
    "buiten",
    "sportief"
   ]
+ },
+ {
+  "id": "valley-run-winter-edition-2027-02-06",
+  "titel": "Valley Run Winter Edition",
+  "van": "2027-02-06",
+  "tot": "2027-02-06",
+  "plaats": "Sportlaan 3, Veenendaal",
+  "omschrijving": "Hardloopevenement in Veenendaal-Oost met verschillende afstanden, 's middags tussen 13.00 en 17.00 uur. Je kunt meedoen of langs de kant komen aanmoedigen.",
+  "url": "https://www.sportserviceveenendaal.nl/agenda/valley-run-winter-edition",
+  "status": "gepubliceerd",
+  "bron": "https://www.sportserviceveenendaal.nl/agenda/valley-run-winter-edition",
+  "categorieen": [
+   "buiten",
+   "sportief"
+  ]
+ },
+ {
+  "id": "uilenexcursie-wageningen-2027-01-10",
+  "titel": "Excursie: op zoek naar drie soorten uilen",
+  "van": "2027-01-10",
+  "tot": "2027-01-10",
+  "plaats": "Omgeving Wageningen",
+  "omschrijving": "Begeleide excursie van ongeveer vier uur door bos, akkers en houtwallen rond Wageningen om uilen te spotten. Aanmelden bij de organisator, die het verzamelpunt doorgeeft; de excursie staat in januari en februari ook op andere data gepland.",
+  "url": "https://www.dagjeindenatuur.nl/drie_soorten_uilen/10-01-2027/",
+  "status": "gepubliceerd",
+  "bron": "https://www.natuurinbeeld.nl/excursies/op-zoek-naar-drie-soorten-uilen-10-01-2027",
+  "categorieen": [
+   "buiten",
+   "rustig"
+  ]
+ },
+ {
+  "id": "lezing-collectiebeheer-belmonte-2027-01-20",
+  "titel": "Lezing: achter de schermen van collectiebeheer",
+  "van": "2027-01-20",
+  "tot": "2027-01-20",
+  "plaats": "Arboretum Belmonte, Wageningen",
+  "omschrijving": "Avondlezing over hoe de grote verzameling bomen en planten van Arboretum Belmonte wordt beheerd, vanaf 19.30 uur.",
+  "url": "https://www.stadwageningen.nl/agenda/2027/1/20/lezing-achter-de-schermen-van-collectiebeheer-door-collectiebeheerder-theo-damen-1324647",
+  "status": "gepubliceerd",
+  "bron": "https://www.stadwageningen.nl/agenda",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "rustig"
+  ]
+ },
+ {
+  "id": "darwin-cafe-wageningen-2027-02-12",
+  "titel": "Darwin Café over de evolutie van het ei",
+  "van": "2027-02-12",
+  "tot": "2027-02-12",
+  "plaats": "Café rad van Wageningen, Wageningen",
+  "omschrijving": "Avond in een café waar het draait om wetenschap en evolutie, dit keer over het ei. Begint om 21.00 uur.",
+  "url": "https://www.stadwageningen.nl/agenda/2027/2/12/darwin-cafe-2027-over-de-evolutie-van-het-ei-1338371",
+  "status": "gepubliceerd",
+  "bron": "https://www.stadwageningen.nl/agenda",
+  "categorieen": [
+   "binnen",
+   "cultuur"
+  ]
  }
 ]
