@@ -1,5 +1,29 @@
 [
   {
+    "slug": "chatgpt-maakt-geluid",
+    "titel": "ChatGPT maakt nu ook geluid bij uw video",
+    "datum": "2026-12-29",
+    "status": "gepubliceerd",
+    "samenvatting": "U beschrijft wat u wilt horen, en ChatGPT maakt er geluidseffecten, achtergrondgeluid of muziek zonder zang van.",
+    "inhoud": [
+      "Regen op de achtergrond, een donderslag op het juiste moment of rustige muziek onder een animatie. Zulk geluid kunt u nu in gewone taal beschrijven, waarna ChatGPT het maakt. OpenAI, het bedrijf achter ChatGPT, bracht deze functie eind december uit.",
+      "## Bijsturen in gewone taal",
+      "U vertelt wat u wilt horen en wanneer het moet klinken. Verschillende geluiden kunnen over elkaar heen liggen. Is de regen te hard, dan vraagt u om een zachtere versie. Ook een gesproken tekst met een kunstmatige stem is mogelijk. De functie komt wereldwijd beschikbaar voor betalende gebruikers, op het web en in het computerprogramma. Er geldt wel een gebruikslimiet.",
+      "## Wat heeft u eraan?",
+      "Een korte video of animatie krijgt zo sneller passend geluid. Er zijn ook grenzen. Liedjes met zang maakt ChatGPT niet, en muziek in de stijl van een bepaalde artiest evenmin. Een eigen opname verbeteren, bijvoorbeeld door ruis weg te halen, kan er niet mee. Een goede geluidsopname blijft dus belangrijk. De uitleg van OpenAI over deze functie zegt niets over zakelijk gebruik. Lees daarom eerst de voorwaarden voordat u het geluid in een bedrijfsvideo zet."
+    ],
+    "bronnen": [
+      {
+        "naam": "OpenAI: uitleg over geluid maken in ChatGPT",
+        "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+      },
+      {
+        "naam": "Neowin: geluid maken in ChatGPT",
+        "url": "https://www.neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users/"
+      }
+    ]
+  },
+  {
     "slug": "live-decor-veranderen",
     "titel": "AI verandert het decor terwijl u live bent",
     "datum": "2026-12-22",
