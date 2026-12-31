@@ -788,5 +788,68 @@
    "cultuur",
    "kinderen"
   ]
+ },
+ {
+  "id": "masters-of-magic-hans-klok-junushoff-2027",
+  "titel": "The Masters of Magic met Hans Klok",
+  "van": "2027-02-23",
+  "tot": "2027-02-24",
+  "plaats": "Theater Junushoff, Wageningen",
+  "omschrijving": "Illusieshow met Hans Klok en een internationaal gezelschap van goochelaars, als Nederlandse première in het Junushoff. De theaters rekenen de voorstelling tot hun jeugd- en familieaanbod.",
+  "url": "https://www.junushoff.nl/programma/the-masters-of-magic-met-o-a-hans-klok-z9wq",
+  "status": "gepubliceerd",
+  "bron": "https://go-kids.nl/arnhem-betuwe-vallei/agenda/the-masters-of-magic-met-hans-klok-or-theater-junushoff",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "kinderen"
+  ]
+ },
+ {
+  "id": "dutch-tenors-rise-up-lampegiet-2027-02-12",
+  "titel": "The Dutch Tenors: Rise up",
+  "van": "2027-02-12",
+  "tot": "2027-02-12",
+  "plaats": "Theater Lampegiet, Veenendaal",
+  "omschrijving": "Avondconcert van het zangtrio The Dutch Tenors met hun voorstelling Rise up.",
+  "url": "https://www.dagjeweg.nl/activiteit/37933521",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/kalender/veenendaal/cultuur",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "rustig"
+  ]
+ },
+ {
+  "id": "rayen-panday-grip-lampegiet-2027-02-13",
+  "titel": "Rayen Panday: Grip",
+  "van": "2027-02-13",
+  "tot": "2027-02-13",
+  "plaats": "Theater Lampegiet, Veenendaal",
+  "omschrijving": "Cabaretier Rayen Panday staat met zijn voorstelling Grip in de Lampegiet.",
+  "url": "https://www.dagjeweg.nl/activiteit/37936029",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/kalender/veenendaal/cultuur",
+  "categorieen": [
+   "binnen",
+   "cultuur",
+   "jongeren"
+  ]
+ },
+ {
+  "id": "sound-of-ireland-dutch-dubliners-lampegiet-2027-02-26",
+  "titel": "The Dutch Dubliners: The Sound of Ireland",
+  "van": "2027-02-26",
+  "tot": "2027-02-26",
+  "plaats": "Theater Lampegiet, Veenendaal",
+  "omschrijving": "Avond met Ierse folkmuziek door The Dutch Dubliners.",
+  "url": "https://www.dagjeweg.nl/activiteit/37936035",
+  "status": "gepubliceerd",
+  "bron": "https://www.dagjeweg.nl/kalender/veenendaal/cultuur?page=2",
+  "categorieen": [
+   "binnen",
+   "cultuur"
+  ]
  }
 ]
